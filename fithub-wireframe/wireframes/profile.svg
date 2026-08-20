@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- Header -->
+    <rect width="390" height="70" fill="#ffffff" />
+    <line x1="0" y1="70" x2="390" y2="70" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="45" font-family="Arial" font-size="20" fill="#333333" font-weight="bold">Profile</text>
+
+    <!-- Profile Header -->
+    <rect x="155" y="100" width="80" height="80" rx="40" fill="#cccccc" />
+    <text x="195" y="148" font-family="Arial" font-size="24" fill="#666666" text-anchor="middle">U</text>
+    
+    <text x="195" y="215" font-family="Arial" font-size="20" fill="#333333" font-weight="bold" text-anchor="middle">Student User</text>
+    <text x="195" y="240" font-family="Arial" font-size="14" fill="#888888" text-anchor="middle">student@university.edu</text>
+
+    <!-- Settings List -->
+    <text x="20" y="300" font-family="Arial" font-size="14" fill="#666666">SETTINGS</text>
+
+    <line x1="20" y1="360" x2="370" y2="360" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="340" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Edit Profile Data</text>
+    <text x="370" y="340" font-family="Arial" font-size="16" fill="#333333" text-anchor="end">></text>
+
+    <line x1="20" y1="420" x2="370" y2="420" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="400" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Update Goals</text>
+    <text x="370" y="400" font-family="Arial" font-size="16" fill="#333333" text-anchor="end">></text>
+
+    <line x1="20" y1="480" x2="370" y2="480" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="460" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Notifications</text>
+    <text x="370" y="460" font-family="Arial" font-size="16" fill="#333333" text-anchor="end">></text>
+
+    <text x="20" y="520" font-family="Arial" font-size="16" fill="#555555" font-weight="bold">Log Out</text>
+
+    <!-- Bottom Nav -->
+    <rect x="0" y="774" width="390" height="70" fill="#ffffff" />
+    <line x1="0" y1="774" x2="390" y2="774" stroke="#dddddd" stroke-width="1" />
+    <text x="48" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">⌂</text>
+    <text x="146" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">▶</text>
+    <text x="244" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">📊</text>
+    <text x="342" y="805" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle">👤</text>
+    <text x="342" y="825" font-family="Arial" font-size="10" fill="#333333" font-weight="bold" text-anchor="middle">Profile</text>
+</svg>

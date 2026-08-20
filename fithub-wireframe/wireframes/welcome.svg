@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <!-- Background -->
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- App Logo Placeholder -->
+    <rect x="145" y="250" width="100" height="100" rx="20" fill="#cccccc" />
+    <text x="195" y="305" font-family="Arial" font-size="16" fill="#666666" text-anchor="middle">Logo</text>
+    
+    <!-- Title and Subtitle -->
+    <text x="195" y="400" font-family="Arial" font-size="32" font-weight="bold" fill="#333333" text-anchor="middle">FitHub</text>
+    <text x="195" y="430" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">Simple fitness tracking</text>
+    <text x="195" y="450" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">for busy students.</text>
+    
+    <!-- Primary Button -->
+    <rect x="40" y="700" width="310" height="50" rx="8" fill="#333333" />
+    <text x="195" y="731" font-family="Arial" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Get Started</text>
+    
+    <!-- Secondary Action -->
+    <text x="195" y="780" font-family="Arial" font-size="14" fill="#555555" text-decoration="underline" text-anchor="middle">Log In</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- Header -->
+    <rect width="390" height="70" fill="#ffffff" />
+    <line x1="0" y1="70" x2="390" y2="70" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="45" font-family="Arial" font-size="20" fill="#333333" font-weight="bold">Progress</text>
+
+    <!-- Chart Card -->
+    <rect x="20" y="90" width="350" height="220" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1" />
+    <text x="40" y="125" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Weekly Activity</text>
+
+    <!-- Chart Bars -->
+    <rect x="40" y="210" width="30" height="60" fill="#cccccc" />
+    <text x="55" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">M</text>
+
+    <rect x="85" y="180" width="30" height="90" fill="#cccccc" />
+    <text x="100" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">T</text>
+
+    <rect x="130" y="220" width="30" height="50" fill="#cccccc" />
+    <text x="145" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">W</text>
+
+    <rect x="175" y="150" width="30" height="120" fill="#555555" />
+    <text x="190" y="285" font-family="Arial" font-size="12" fill="#333333" font-weight="bold" text-anchor="middle">T</text>
+
+    <rect x="220" y="260" width="30" height="10" fill="#cccccc" />
+    <text x="235" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">F</text>
+
+    <rect x="265" y="260" width="30" height="10" fill="#cccccc" />
+    <text x="280" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">S</text>
+
+    <rect x="310" y="260" width="30" height="10" fill="#cccccc" />
+    <text x="325" y="285" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">S</text>
+
+    <!-- Stats -->
+    <rect x="20" y="330" width="165" height="120" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1" />
+    <text x="102" y="380" font-family="Arial" font-size="32" fill="#333333" font-weight="bold" text-anchor="middle">4</text>
+    <text x="102" y="410" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">Current Streak</text>
+
+    <rect x="205" y="330" width="165" height="120" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1" />
+    <text x="287" y="380" font-family="Arial" font-size="32" fill="#333333" font-weight="bold" text-anchor="middle">3</text>
+    <text x="287" y="410" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">Workouts</text>
+
+    <!-- Bottom Nav -->
+    <rect x="0" y="774" width="390" height="70" fill="#ffffff" />
+    <line x1="0" y1="774" x2="390" y2="774" stroke="#dddddd" stroke-width="1" />
+    <text x="48" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">⌂</text>
+    <text x="146" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">▶</text>
+    <text x="244" y="805" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle">📊</text>
+    <text x="244" y="825" font-family="Arial" font-size="10" fill="#333333" font-weight="bold" text-anchor="middle">Progress</text>
+    <text x="342" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">👤</text>
+</svg>

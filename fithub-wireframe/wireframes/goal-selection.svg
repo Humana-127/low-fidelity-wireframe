@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- Header -->
+    <rect width="390" height="60" fill="#ffffff" />
+    <line x1="0" y1="60" x2="390" y2="60" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="38" font-family="Arial" font-size="20" fill="#333333">←</text>
+    <text x="195" y="38" font-family="Arial" font-size="18" fill="#333333" font-weight="bold" text-anchor="middle">Select a Goal</text>
+
+    <!-- Goal Cards -->
+    <rect x="20" y="80" width="350" height="80" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1" />
+    <text x="40" y="110" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Stay Active</text>
+    <text x="40" y="135" font-family="Arial" font-size="12" fill="#666666">Get daily steps and light workouts.</text>
+
+    <!-- Selected Goal Card -->
+    <rect x="20" y="180" width="350" height="80" rx="12" fill="#eeeeee" stroke="#555555" stroke-width="2" />
+    <text x="40" y="210" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Build Habit</text>
+    <text x="40" y="235" font-family="Arial" font-size="12" fill="#666666">Focus on daily consistency and water intake.</text>
+
+    <rect x="20" y="280" width="350" height="80" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1" />
+    <text x="40" y="310" font-family="Arial" font-size="16" fill="#333333" font-weight="bold">Build Muscle</text>
+    <text x="40" y="335" font-family="Arial" font-size="12" fill="#666666">Focus on strength workouts.</text>
+
+    <!-- Finish Button -->
+    <rect x="20" y="750" width="350" height="50" rx="8" fill="#333333" />
+    <text x="195" y="781" font-family="Arial" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Finish Setup</text>
+</svg>

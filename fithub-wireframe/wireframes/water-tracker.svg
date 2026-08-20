@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- Header -->
+    <rect width="390" height="60" fill="#ffffff" />
+    <line x1="0" y1="60" x2="390" y2="60" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="38" font-family="Arial" font-size="20" fill="#333333">←</text>
+    <text x="195" y="38" font-family="Arial" font-size="18" fill="#333333" font-weight="bold" text-anchor="middle">Hydration</text>
+
+    <!-- Bottle Graphic -->
+    <path d="M 165 90 L 225 90 L 225 100 L 245 120 L 245 280 A 10 10 0 0 1 235 290 L 155 290 A 10 10 0 0 1 145 280 L 145 120 L 165 100 Z" fill="none" stroke="#333333" stroke-width="4" />
+    <rect x="165" y="85" width="60" height="10" fill="#333333" />
+    
+    <!-- Water Level (3/8 is approx 37%) -->
+    <path d="M 147 215 L 243 215 L 243 280 A 8 8 0 0 1 235 288 L 155 288 A 8 8 0 0 1 147 280 Z" fill="#999999" />
+
+    <text x="195" y="340" font-family="Arial" font-size="24" fill="#333333" font-weight="bold" text-anchor="middle">3 / 8 Glasses</text>
+
+    <!-- Actions -->
+    <circle cx="95" cy="420" r="25" fill="#eeeeee" />
+    <text x="95" y="428" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle">-</text>
+
+    <rect x="140" y="395" width="210" height="50" rx="8" fill="#333333" />
+    <text x="245" y="426" font-family="Arial" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Add Glass</text>
+
+    <!-- History List -->
+    <line x1="20" y1="520" x2="370" y2="520" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="500" font-family="Arial" font-size="16" fill="#333333">10:30 AM</text>
+    <text x="370" y="500" font-family="Arial" font-size="16" fill="#666666" text-anchor="end">1 Glass</text>
+
+    <line x1="20" y1="580" x2="370" y2="580" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="560" font-family="Arial" font-size="16" fill="#333333">08:15 AM</text>
+    <text x="370" y="560" font-family="Arial" font-size="16" fill="#666666" text-anchor="end">2 Glasses</text>
+
+    <!-- Bottom Nav -->
+    <rect x="0" y="774" width="390" height="70" fill="#ffffff" />
+    <line x1="0" y1="774" x2="390" y2="774" stroke="#dddddd" stroke-width="1" />
+    <text x="48" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">⌂</text>
+    <text x="146" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">▶</text>
+    <text x="244" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">📊</text>
+    <text x="342" y="805" font-family="Arial" font-size="24" fill="#888888" text-anchor="middle">👤</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#f5f5f5" />
+    
+    <!-- Header -->
+    <rect width="390" height="60" fill="#ffffff" />
+    <line x1="0" y1="60" x2="390" y2="60" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="38" font-family="Arial" font-size="18" fill="#333333" font-weight="bold">Basic Setup</text>
+
+    <text x="20" y="90" font-family="Arial" font-size="14" fill="#666666">Help us calculate your targets.</text>
+
+    <!-- Age Field -->
+    <text x="20" y="130" font-family="Arial" font-size="12" fill="#666666">Age</text>
+    <rect x="20" y="140" width="350" height="40" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="1" />
+    <text x="35" y="165" font-family="Arial" font-size="14" fill="#aaaaaa">20</text>
+
+    <!-- Height Field -->
+    <text x="20" y="210" font-family="Arial" font-size="12" fill="#666666">Height (cm)</text>
+    <rect x="20" y="220" width="350" height="40" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="1" />
+    <text x="35" y="245" font-family="Arial" font-size="14" fill="#aaaaaa">170</text>
+
+    <!-- Weight Field -->
+    <text x="20" y="290" font-family="Arial" font-size="12" fill="#666666">Weight (kg)</text>
+    <rect x="20" y="300" width="350" height="40" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="1" />
+    <text x="35" y="325" font-family="Arial" font-size="14" fill="#aaaaaa">65</text>
+
+    <!-- Continue Button -->
+    <rect x="20" y="370" width="350" height="50" rx="8" fill="#333333" />
+    <text x="195" y="401" font-family="Arial" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Continue</text>
+</svg>

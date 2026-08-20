@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitHub - Low-Fidelity Wireframe Prototype</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mobile-container">
+        
+        <!-- Welcome Screen -->
+        <div id="screen-welcome" class="screen active">
+            <div class="center-content">
+                <div class="placeholder-logo">Logo</div>
+                <h1>FitHub</h1>
+                <p>Simple fitness tracking for busy students.</p>
+            </div>
+            <div class="bottom-actions">
+                <button class="btn-primary" onclick="navigate('screen-login')">Get Started</button>
+                <button class="btn-text" onclick="navigate('screen-login')">Log In</button>
+            </div>
+        </div>
+
+        <!-- Login Screen -->
+        <div id="screen-login" class="screen">
+            <div class="header">
+                <button class="btn-icon" onclick="navigate('screen-welcome')">←</button>
+                <h2>Sign In</h2>
+                <div style="width: 24px;"></div>
+            </div>
+            <div class="content">
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="student@university.edu" readonly>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" readonly>
+                </div>
+                <button class="btn-primary" onclick="navigate('screen-profile-setup')">Log In</button>
+                
+                <div class="divider"><span>OR</span></div>
+                
+                <button class="btn-secondary">Sign in with Google</button>
+                <button class="btn-secondary">Sign in with Apple</button>
+            </div>
+        </div>
+
+        <!-- Profile Setup -->
+        <div id="screen-profile-setup" class="screen">
+            <div class="header">
+                <h2>Basic Setup</h2>
+            </div>
+            <div class="content">
+                <p>Help us calculate your targets.</p>
+                <div class="input-group">
+                    <label>Age</label>
+                    <input type="text" placeholder="20" readonly>
+                </div>
+                <div class="input-group">
+                    <label>Height (cm)</label>
+                    <input type="text" placeholder="170" readonly>
+                </div>
+                <div class="input-group">
+                    <label>Weight (kg)</label>
+                    <input type="text" placeholder="65" readonly>
+                </div>
+                <button class="btn-primary" onclick="navigate('screen-goal')">Continue</button>
+            </div>
+        </div>
+
+        <!-- Goal Selection -->
+        <div id="screen-goal" class="screen">
+            <div class="header">
+                <button class="btn-icon" onclick="navigate('screen-profile-setup')">←</button>
+                <h2>Select a Goal</h2>
+                <div style="width: 24px;"></div>
+            </div>
+            <div class="content">
+                <div class="card selectable" onclick="selectGoal(this)">
+                    <h3>Stay Active</h3>
+                    <p>Get daily steps and light workouts.</p>
+                </div>
+                <div class="card selectable" onclick="selectGoal(this)">
+                    <h3>Build Habit</h3>
+                    <p>Focus on daily consistency and water intake.</p>
+                </div>
+                <div class="card selectable" onclick="selectGoal(this)">
+                    <h3>Build Muscle</h3>
+                    <p>Focus on strength workouts.</p>
+                </div>
+                <button class="btn-primary mt-auto" onclick="navigate('screen-home')">Finish Setup</button>
+            </div>
+        </div>
+
+        <!-- Home Dashboard -->
+        <div id="screen-home" class="screen with-nav">
+            <div class="header">
+                <h2>Hi, Student!</h2>
+                <div class="placeholder-avatar-small">U</div>
+            </div>
+            <div class="content">
+                <!-- Steps Card -->
+                <div class="card hero-card">
+                    <h3>Today's Steps</h3>
+                    <div class="progress-circle">
+                        <span>4,200</span>
+                        <small>/ 8,000</small>
+                    </div>
+                </div>
+
+                <!-- Water & Goal -->
+                <div class="row">
+                    <div class="card half" onclick="navigate('screen-water')">
+                        <h3>Water</h3>
+                        <div class="water-count"><span id="water-text">3</span> / 8</div>
+                        <button class="btn-small" onclick="addWater(event)">+ Add</button>
+                    </div>
+                    <div class="card half" onclick="navigate('screen-progress')">
+                        <h3>Daily Goal</h3>
+                        <div class="placeholder-icon">✓</div>
+                        <p>On track</p>
+                    </div>
+                </div>
+
+                <!-- Quick Workout -->
+                <h3 class="section-title">Quick Workout</h3>
+                <div class="card row-card" onclick="navigate('screen-workout-details')">
+                    <div class="placeholder-img-small">Img</div>
+                    <div>
+                        <h4>Study Break Stretch</h4>
+                        <p>10 mins • Low Intensity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Workouts List -->
+        <div id="screen-workouts" class="screen with-nav">
+            <div class="header">
+                <h2>Workouts</h2>
+            </div>
+            <div class="content">
+                <div class="search-bar">Search workouts...</div>
+                <div class="chips">
+                    <div class="chip active">All</div>
+                    <div class="chip">Cardio</div>
+                    <div class="chip">Strength</div>
+                </div>
+                
+                <div class="card row-card" onclick="navigate('screen-workout-details')">
+                    <div class="placeholder-img-small">Img</div>
+                    <div>
+                        <h4>Morning Run</h4>
+                        <p>20 mins • Cardio</p>
+                    </div>
+                </div>
+                <div class="card row-card" onclick="navigate('screen-workout-details')">
+                    <div class="placeholder-img-small">Img</div>
+                    <div>
+                        <h4>Quick Core</h4>
+                        <p>15 mins • Strength</p>
+                    </div>
+                </div>
+                <div class="card row-card" onclick="navigate('screen-workout-details')">
+                    <div class="placeholder-img-small">Img</div>
+                    <div>
+                        <h4>Study Break Stretch</h4>
+                        <p>10 mins • Recovery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Workout Details -->
+        <div id="screen-workout-details" class="screen">
+            <div class="header">
+                <button class="btn-icon" onclick="navigate('screen-workouts')">←</button>
+                <h2>Workout</h2>
+                <div style="width: 24px;"></div>
+            </div>
+            <div class="content no-pad">
+                <div class="placeholder-hero-img">Video Placeholder</div>
+                <div class="pad-content">
+                    <h2>Study Break Stretch</h2>
+                    <p class="subtitle">10 mins • Low Intensity • No Equipment</p>
+                    
+                    <h3 class="section-title">Exercises (3)</h3>
+                    <div class="list-item">
+                        <span>Neck Rolls</span>
+                        <span>2 mins</span>
+                    </div>
+                    <div class="list-item">
+                        <span>Shoulder Shrugs</span>
+                        <span>3 mins</span>
+                    </div>
+                    <div class="list-item">
+                        <span>Torso Twist</span>
+                        <span>5 mins</span>
+                    </div>
+                    
+                    <button class="btn-primary mt-auto" onclick="alert('Workout Started!')">Start Workout</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Water Tracker -->
+        <div id="screen-water" class="screen with-nav">
+            <div class="header">
+                <button class="btn-icon" onclick="navigate('screen-home')">←</button>
+                <h2>Hydration</h2>
+                <div style="width: 24px;"></div>
+            </div>
+            <div class="content text-center">
+                <div class="water-bottle">
+                    <div class="water-fill" id="water-fill-level" style="height: 37.5%;"></div>
+                </div>
+                <h2><span id="water-detail-text">3</span> / 8 Glasses</h2>
+                
+                <div class="action-row mt-auto">
+                    <button class="btn-secondary btn-round" onclick="subWaterDetail()">-</button>
+                    <button class="btn-primary" onclick="addWaterDetail()">Add Glass</button>
+                </div>
+                
+                <div class="list-item mt-20">
+                    <span>10:30 AM</span>
+                    <span>1 Glass</span>
+                </div>
+                <div class="list-item">
+                    <span>08:15 AM</span>
+                    <span>2 Glasses</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div id="screen-progress" class="screen with-nav">
+            <div class="header">
+                <h2>Progress</h2>
+            </div>
+            <div class="content">
+                <div class="card">
+                    <h3>Weekly Activity</h3>
+                    <div class="placeholder-chart">
+                        <div class="bar" style="height: 40%">M</div>
+                        <div class="bar" style="height: 60%">T</div>
+                        <div class="bar" style="height: 30%">W</div>
+                        <div class="bar active" style="height: 80%">T</div>
+                        <div class="bar" style="height: 0%">F</div>
+                        <div class="bar" style="height: 0%">S</div>
+                        <div class="bar" style="height: 0%">S</div>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="card half text-center">
+                        <h2>4</h2>
+                        <p>Current Streak</p>
+                    </div>
+                    <div class="card half text-center">
+                        <h2>3</h2>
+                        <p>Workouts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile -->
+        <div id="screen-profile" class="screen with-nav">
+            <div class="header">
+                <h2>Profile</h2>
+            </div>
+            <div class="content">
+                <div class="profile-header text-center">
+                    <div class="placeholder-avatar-large">U</div>
+                    <h3>Student User</h3>
+                    <p>student@university.edu</p>
+                </div>
+                
+                <h3 class="section-title">Settings</h3>
+                <div class="list-item arrow">
+                    <span>Edit Profile Data</span>
+                    <span>></span>
+                </div>
+                <div class="list-item arrow" onclick="navigate('screen-goal')">
+                    <span>Update Goals</span>
+                    <span>></span>
+                </div>
+                <div class="list-item arrow">
+                    <span>Notifications</span>
+                    <span>></span>
+                </div>
+                <div class="list-item text-danger" onclick="navigate('screen-welcome')">
+                    <span>Log Out</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-item active" onclick="navTab(this, 'screen-home')">
+                <div class="nav-icon">⌂</div>
+                <span>Home</span>
+            </div>
+            <div class="nav-item" onclick="navTab(this, 'screen-workouts')">
+                <div class="nav-icon">▶</div>
+                <span>Workouts</span>
+            </div>
+            <div class="nav-item" onclick="navTab(this, 'screen-progress')">
+                <div class="nav-icon">📊</div>
+                <span>Progress</span>
+            </div>
+            <div class="nav-item" onclick="navTab(this, 'screen-profile')">
+                <div class="nav-icon">👤</div>
+                <span>Profile</span>
+            </div>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

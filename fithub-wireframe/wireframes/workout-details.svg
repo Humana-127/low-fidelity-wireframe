@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <rect width="390" height="844" fill="#ffffff" />
+    
+    <!-- Header -->
+    <rect width="390" height="60" fill="#ffffff" />
+    <text x="20" y="38" font-family="Arial" font-size="20" fill="#333333">←</text>
+    <text x="195" y="38" font-family="Arial" font-size="18" fill="#333333" font-weight="bold" text-anchor="middle">Workout</text>
+
+    <!-- Hero Image -->
+    <rect x="0" y="60" width="390" height="200" fill="#cccccc" />
+    <text x="195" y="165" font-family="Arial" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">Video Placeholder</text>
+
+    <!-- Info -->
+    <text x="20" y="300" font-family="Arial" font-size="24" fill="#333333" font-weight="bold">Study Break Stretch</text>
+    <text x="20" y="330" font-family="Arial" font-size="14" fill="#888888">10 mins • Low Intensity • No Equipment</text>
+
+    <!-- Exercises -->
+    <text x="20" y="380" font-family="Arial" font-size="14" fill="#666666">EXERCISES (3)</text>
+    
+    <line x1="20" y1="440" x2="370" y2="440" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="420" font-family="Arial" font-size="16" fill="#333333">Neck Rolls</text>
+    <text x="370" y="420" font-family="Arial" font-size="16" fill="#666666" text-anchor="end">2 mins</text>
+
+    <line x1="20" y1="500" x2="370" y2="500" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="480" font-family="Arial" font-size="16" fill="#333333">Shoulder Shrugs</text>
+    <text x="370" y="480" font-family="Arial" font-size="16" fill="#666666" text-anchor="end">3 mins</text>
+
+    <line x1="20" y1="560" x2="370" y2="560" stroke="#dddddd" stroke-width="1" />
+    <text x="20" y="540" font-family="Arial" font-size="16" fill="#333333">Torso Twist</text>
+    <text x="370" y="540" font-family="Arial" font-size="16" fill="#666666" text-anchor="end">5 mins</text>
+
+    <!-- Start Button -->
+    <rect x="20" y="750" width="350" height="50" rx="8" fill="#333333" />
+    <text x="195" y="781" font-family="Arial" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Start Workout</text>
+</svg>
